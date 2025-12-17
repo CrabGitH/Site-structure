@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приклад структури сайту</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Верхній блок сайту -->
+    <header>
+        <h1>Мій навчальний сайт</h1>
+        <p>Приклад використання семантичних тегів HTML5</p>
+    </header>
+
+    <!-- Навігація по сайту -->
+    <nav>
+        <ul>
+            <li><a href="#section1">Вступ</a></li>
+            <li><a href="#section2">Заголовки</a></li>
+            <li><a href="#section3">Параграфи</a></li>
+            <li><a href="#section4">Списки</a></li>
+            <li><a href="#section5">Висновок</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Бокова панель -->
+        <aside>
+            <h2>Навігація по тексту</h2>
+            <ul>
+                <li><a href="#section1">Вступ</a></li>
+                <li><a href="#section2">Заголовки</a></li>
+                <li><a href="#section3">Параграфи</a></li>
+                <li><a href="#section4">Списки</a></li>
+                <li><a href="#section5">Висновок</a></li>
+            </ul>
+        </aside>
+
+        <!-- Основний контент -->
+        <main>
+            <section id="section1">
+                <h2>Вступ</h2>
+                <p>У цьому розділі ми розглянемо базові принципи роботи з великим текстом у HTML. Основна мета — навчитися структуровано оформляти текст, щоб його було зручно читати та навігувати.</p>
+            </section>
+
+            <section id="section2">
+                <h2>Заголовки</h2>
+                <article>
+                    <h3>Теги заголовків h1-h6</h3>
+                    <p>HTML надає шість рівнів заголовків: від <code>&lt;h1&gt;</code> до <code>&lt;h6&gt;</code>. Вони використовуються для структурування тексту та логічного розділення на блоки.</p>
+                </article>
+                <article>
+                    <h3>Використання заголовків у документах</h3>
+                    <p>Заголовки допомагають користувачам і пошуковим системам швидко орієнтуватися в структурі документа. Рекомендується використовувати <code>h1</code> лише один раз на сторінці для основного заголовка.</p>
+                </article>
+            </section>
+
+            <section id="section3">
+                <h2>Параграфи</h2>
+                <p>Параграфи <code>&lt;p&gt;</code> використовуються для структурованого подання тексту. Вони можуть містити інші елементи, такі як <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code> або <code>&lt;a&gt;</code>.</p>
+            </section>
+
+            <section id="section4">
+                <h2>Списки</h2>
+                <article>
+                    <h3>Маркірований список</h3>
+                    <ul>
+                        <li>Пункт 1</li>
+                        <li>Пункт 2</li>
+                        <li>Пункт 3</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Нумерований список</h3>
+                    <ol>
+                        <li>Перший</li>
+                        <li>Другий</li>
+                        <li>Третій</li>
+                    </ol>
+                </article>
+            </section>
+
+            <section id="section5">
+                <h2>Висновок</h2>
+                <p>Використання семантичних тегів <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> та <code>&lt;footer&gt;</code> дозволяє створювати структуровані та зручні для користувача веб-сторінки.</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Підвал сайту -->
+    <footer>
+        <p>&copy; 2025 Мій навчальний сайт. Всі права захищено.</p>
+    </footer>
+
+</body>
+</html>
